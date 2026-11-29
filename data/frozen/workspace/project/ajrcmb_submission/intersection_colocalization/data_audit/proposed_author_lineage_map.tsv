@@ -1,0 +1,45 @@
+author_celltype	proposed_lineage	basis	scope
+AT1	Epithelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+AT2-a	Epithelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+AT2-b	Epithelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Act. Arterial	Endothelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Act. B cell	Lymphoid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Act. Cd16+ Mono	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Act. NK cell	Lymphoid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Acta2+ Pericyte	Mesenchymal	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Alv. Mac	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Arterial	Endothelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+B cell	Lymphoid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Basophil	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Brush cell	Epithelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Cd14+ Mono	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Cd16+ Mono	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Cd4+ T cell	Lymphoid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Cd8+ T cell	Lymphoid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Ciliated cell	Epithelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Club cell	Epithelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Col13a1+ Fibroblast	Mesenchymal	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Col14a1+ Fibroblast	Mesenchymal	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+DC-3	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Inflammatory ECs	Endothelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Int. Mac	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Lymphatic ECs	Endothelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Matrix Fibroblast	Mesenchymal	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Megakaroycyte	Megakaryocytic	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Mesothelial	Mesothelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+NK cell	Lymphoid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+NKT cell	Lymphoid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Neutrophil	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Pdzd2+ Pericyte	Mesenchymal	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Pro. Alv. Mac	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Pro. NK cell	Lymphoid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Pro. T cell	Lymphoid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+SMCs/Myofibroblast	Mesenchymal	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Trans. Mono	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Treg	Lymphoid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+Venous	Endothelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+aCap	Endothelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+cDC	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+gCap	Endothelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+gCap ERG	Endothelial	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate
+pDC	Myeloid	Author label semantics only; no target expression read	Sensitivity hierarchy, not a new independent annotation or extra replicate

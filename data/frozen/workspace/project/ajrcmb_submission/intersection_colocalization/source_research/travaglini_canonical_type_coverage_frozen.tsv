@@ -1,0 +1,58 @@
+canonical_cell_type	P1_cells	P2_cells	P3_cells	all_three_donors_ge20
+Adventitial Fibroblast	133	71	353	True
+Airway Smooth Muscle	108	258	327	True
+Alveolar Epithelial Type 1	26	290	656	True
+Alveolar Epithelial Type 2	494	535	2785	True
+Alveolar Fibroblast	45	402	849	True
+Artery	208	968	308	True
+B	27	30	193	True
+Basal	18	181	231	False
+Basophil/Mast 1	117	765	467	True
+Basophil/Mast 2	0	0	552	False
+Bronchial Vessel 1	127	0	328	False
+Bronchial Vessel 2	103	0	132	False
+CD4+ Memory/Effector T	13	505	1901	False
+CD4+ Naive T	11	78	199	False
+CD8+ Memory/Effector T	144	414	213	True
+CD8+ Naive T	364	513	534	True
+Capillary	572	5385	1434	True
+Capillary Aerocyte	300	3237	815	True
+Capillary Intermediate 1	0	628	0	False
+Capillary Intermediate 2	0	464	0	False
+Ciliated	86	747	488	True
+Classical Monocyte	179	292	542	True
+Club	176	109	641	True
+Differentiating Basal	47	0	202	False
+EREG+ Dendritic	27	115	0	False
+Fibromyocyte	0	0	98	False
+Goblet	0	0	159	False
+IGSF21+ Dendritic	48	112	118	True
+Intermediate Monocyte	0	188	0	False
+Ionocyte	0	0	22	False
+Lipofibroblast	35	0	0	False
+Lymphatic	33	254	180	True
+Macrophage	3167	6262	5305	True
+Mesothelial	29	0	0	False
+Mucous	0	358	133	False
+Myeloid Dendritic Type 1	15	65	50	False
+Myeloid Dendritic Type 2	49	27	160	True
+Myofibroblast	34	52	162	True
+Natural Killer	361	2678	1211	True
+Natural Killer T	0	92	243	False
+Neuroendocrine	0	0	11	False
+Nonclassical Monocyte	67	269	268	True
+OLR1+ Classical Monocyte	0	207	0	False
+Pericyte	74	1135	399	True
+Plasma	20	0	161	False
+Plasmacytoid Dendritic	16	53	47	False
+Platelet/Megakaryocyte	1	0	10	False
+Proliferating Basal	6	0	39	False
+Proliferating Macrophage	31	107	88	True
+Proliferating NK/T	0	59	42	False
+Proximal Basal	0	0	157	False
+Proximal Ciliated	0	0	88	False
+Serous	0	0	24	False
+Signaling Alveolar Epithelial Type 2	0	0	669	False
+TREM2+ Dendritic	59	0	100	False
+Vascular Smooth Muscle	0	86	383	False
+Vein	154	802	199	True

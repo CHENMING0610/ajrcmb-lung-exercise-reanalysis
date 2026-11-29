@@ -1,0 +1,101 @@
+column_index	column_id	resolution	unit	cell_type	n_cells	library_size
+0	fine|1_Bar1|AT2-a	fine	1_Bar1	AT2-a	50	426837
+1	fine|1_Bar1|Act. Arterial	fine	1_Bar1	Act. Arterial	29	58348
+2	fine|1_Bar1|Act. Cd16+ Mono	fine	1_Bar1	Act. Cd16+ Mono	64	192697
+3	fine|1_Bar1|Act. NK cell	fine	1_Bar1	Act. NK cell	31	84860
+4	fine|1_Bar1|Alv. Mac	fine	1_Bar1	Alv. Mac	69	764813
+5	fine|1_Bar1|Arterial	fine	1_Bar1	Arterial	44	78743
+6	fine|1_Bar1|B cell	fine	1_Bar1	B cell	87	172651
+7	fine|1_Bar1|Cd14+ Mono	fine	1_Bar1	Cd14+ Mono	28	139453
+8	fine|1_Bar1|Cd16+ Mono	fine	1_Bar1	Cd16+ Mono	205	527700
+9	fine|1_Bar1|Cd4+ T cell	fine	1_Bar1	Cd4+ T cell	81	192352
+10	fine|1_Bar1|Cd8+ T cell	fine	1_Bar1	Cd8+ T cell	42	127107
+11	fine|1_Bar1|Inflammatory ECs	fine	1_Bar1	Inflammatory ECs	60	65531
+12	fine|1_Bar1|Matrix Fibroblast	fine	1_Bar1	Matrix Fibroblast	34	34158
+13	fine|1_Bar1|NK cell	fine	1_Bar1	NK cell	173	477550
+14	fine|1_Bar1|Neutrophil	fine	1_Bar1	Neutrophil	37	48346
+15	fine|1_Bar1|SMCs/Myofibroblast	fine	1_Bar1	SMCs/Myofibroblast	32	73465
+16	fine|1_Bar1|Treg	fine	1_Bar1	Treg	36	115518
+17	fine|1_Bar1|Venous	fine	1_Bar1	Venous	54	117643
+18	fine|1_Bar1|gCap	fine	1_Bar1	gCap	216	305304
+19	fine|1_Bar1|gCap ERG	fine	1_Bar1	gCap ERG	51	71827
+20	fine|1_Bar2|AT2-a	fine	1_Bar2	AT2-a	35	285688
+21	fine|1_Bar2|Act. Arterial	fine	1_Bar2	Act. Arterial	25	45744
+22	fine|1_Bar2|Act. Cd16+ Mono	fine	1_Bar2	Act. Cd16+ Mono	33	98629
+23	fine|1_Bar2|Act. NK cell	fine	1_Bar2	Act. NK cell	37	101691
+24	fine|1_Bar2|Alv. Mac	fine	1_Bar2	Alv. Mac	64	746253
+25	fine|1_Bar2|Arterial	fine	1_Bar2	Arterial	45	80087
+26	fine|1_Bar2|B cell	fine	1_Bar2	B cell	118	212793
+27	fine|1_Bar2|Cd14+ Mono	fine	1_Bar2	Cd14+ Mono	27	148110
+28	fine|1_Bar2|Cd16+ Mono	fine	1_Bar2	Cd16+ Mono	172	460993
+29	fine|1_Bar2|Cd4+ T cell	fine	1_Bar2	Cd4+ T cell	122	278670
+30	fine|1_Bar2|Cd8+ T cell	fine	1_Bar2	Cd8+ T cell	53	148315
+31	fine|1_Bar2|Inflammatory ECs	fine	1_Bar2	Inflammatory ECs	54	59538
+32	fine|1_Bar2|Matrix Fibroblast	fine	1_Bar2	Matrix Fibroblast	38	51474
+33	fine|1_Bar2|NK cell	fine	1_Bar2	NK cell	123	358162
+34	fine|1_Bar2|Neutrophil	fine	1_Bar2	Neutrophil	31	42769
+35	fine|1_Bar2|SMCs/Myofibroblast	fine	1_Bar2	SMCs/Myofibroblast	41	93302
+36	fine|1_Bar2|Treg	fine	1_Bar2	Treg	32	107366
+37	fine|1_Bar2|Venous	fine	1_Bar2	Venous	39	83865
+38	fine|1_Bar2|gCap	fine	1_Bar2	gCap	241	352846
+39	fine|1_Bar2|gCap ERG	fine	1_Bar2	gCap ERG	67	99418
+40	fine|3_Bar19|AT2-a	fine	3_Bar19	AT2-a	77	868795
+41	fine|3_Bar19|Act. Arterial	fine	3_Bar19	Act. Arterial	33	93763
+42	fine|3_Bar19|Act. Cd16+ Mono	fine	3_Bar19	Act. Cd16+ Mono	44	145273
+43	fine|3_Bar19|Act. NK cell	fine	3_Bar19	Act. NK cell	36	109123
+44	fine|3_Bar19|Alv. Mac	fine	3_Bar19	Alv. Mac	67	955198
+45	fine|3_Bar19|Arterial	fine	3_Bar19	Arterial	31	61596
+46	fine|3_Bar19|B cell	fine	3_Bar19	B cell	170	362370
+47	fine|3_Bar19|Cd14+ Mono	fine	3_Bar19	Cd14+ Mono	76	455161
+48	fine|3_Bar19|Cd16+ Mono	fine	3_Bar19	Cd16+ Mono	148	452127
+49	fine|3_Bar19|Cd4+ T cell	fine	3_Bar19	Cd4+ T cell	252	807300
+50	fine|3_Bar19|Cd8+ T cell	fine	3_Bar19	Cd8+ T cell	133	519495
+51	fine|3_Bar19|Inflammatory ECs	fine	3_Bar19	Inflammatory ECs	33	62936
+52	fine|3_Bar19|Matrix Fibroblast	fine	3_Bar19	Matrix Fibroblast	29	87754
+53	fine|3_Bar19|NK cell	fine	3_Bar19	NK cell	95	311817
+54	fine|3_Bar19|Neutrophil	fine	3_Bar19	Neutrophil	153	288256
+55	fine|3_Bar19|SMCs/Myofibroblast	fine	3_Bar19	SMCs/Myofibroblast	39	128373
+56	fine|3_Bar19|Treg	fine	3_Bar19	Treg	52	273808
+57	fine|3_Bar19|Venous	fine	3_Bar19	Venous	34	97285
+58	fine|3_Bar19|gCap	fine	3_Bar19	gCap	150	281561
+59	fine|3_Bar19|gCap ERG	fine	3_Bar19	gCap ERG	55	108723
+60	fine|3_Bar20|AT2-a	fine	3_Bar20	AT2-a	80	900283
+61	fine|3_Bar20|Act. Arterial	fine	3_Bar20	Act. Arterial	25	64780
+62	fine|3_Bar20|Act. Cd16+ Mono	fine	3_Bar20	Act. Cd16+ Mono	90	318897
+63	fine|3_Bar20|Act. NK cell	fine	3_Bar20	Act. NK cell	71	232460
+64	fine|3_Bar20|Alv. Mac	fine	3_Bar20	Alv. Mac	86	1147002
+65	fine|3_Bar20|Arterial	fine	3_Bar20	Arterial	22	43018
+66	fine|3_Bar20|B cell	fine	3_Bar20	B cell	266	562430
+67	fine|3_Bar20|Cd14+ Mono	fine	3_Bar20	Cd14+ Mono	137	850503
+68	fine|3_Bar20|Cd16+ Mono	fine	3_Bar20	Cd16+ Mono	423	1386387
+69	fine|3_Bar20|Cd4+ T cell	fine	3_Bar20	Cd4+ T cell	240	748102
+70	fine|3_Bar20|Cd8+ T cell	fine	3_Bar20	Cd8+ T cell	97	393913
+71	fine|3_Bar20|Inflammatory ECs	fine	3_Bar20	Inflammatory ECs	31	40572
+72	fine|3_Bar20|Matrix Fibroblast	fine	3_Bar20	Matrix Fibroblast	23	42799
+73	fine|3_Bar20|NK cell	fine	3_Bar20	NK cell	222	645326
+74	fine|3_Bar20|Neutrophil	fine	3_Bar20	Neutrophil	202	429486
+75	fine|3_Bar20|SMCs/Myofibroblast	fine	3_Bar20	SMCs/Myofibroblast	24	80464
+76	fine|3_Bar20|Treg	fine	3_Bar20	Treg	87	497199
+77	fine|3_Bar20|Venous	fine	3_Bar20	Venous	31	85384
+78	fine|3_Bar20|gCap	fine	3_Bar20	gCap	168	285447
+79	fine|3_Bar20|gCap ERG	fine	3_Bar20	gCap ERG	45	88967
+80	lineage|1_Bar1|Epithelial	lineage	1_Bar1	Epithelial	89	514402
+81	lineage|1_Bar1|Endothelial	lineage	1_Bar1	Endothelial	475	733281
+82	lineage|1_Bar1|Mesenchymal	lineage	1_Bar1	Mesenchymal	104	193073
+83	lineage|1_Bar1|Myeloid	lineage	1_Bar1	Myeloid	498	2165384
+84	lineage|1_Bar1|Lymphoid	lineage	1_Bar1	Lymphoid	488	1293860
+85	lineage|1_Bar2|Epithelial	lineage	1_Bar2	Epithelial	85	558932
+86	lineage|1_Bar2|Endothelial	lineage	1_Bar2	Endothelial	493	763941
+87	lineage|1_Bar2|Mesenchymal	lineage	1_Bar2	Mesenchymal	120	248365
+88	lineage|1_Bar2|Myeloid	lineage	1_Bar2	Myeloid	404	2017341
+89	lineage|1_Bar2|Lymphoid	lineage	1_Bar2	Lymphoid	519	1353084
+90	lineage|3_Bar19|Epithelial	lineage	3_Bar19	Epithelial	174	1670648
+91	lineage|3_Bar19|Endothelial	lineage	3_Bar19	Endothelial	398	898084
+92	lineage|3_Bar19|Mesenchymal	lineage	3_Bar19	Mesenchymal	93	334051
+93	lineage|3_Bar19|Myeloid	lineage	3_Bar19	Myeloid	705	3630458
+94	lineage|3_Bar19|Lymphoid	lineage	3_Bar19	Lymphoid	821	2678038
+95	lineage|3_Bar20|Epithelial	lineage	3_Bar20	Epithelial	127	1251813
+96	lineage|3_Bar20|Endothelial	lineage	3_Bar20	Endothelial	376	773778
+97	lineage|3_Bar20|Mesenchymal	lineage	3_Bar20	Mesenchymal	76	240173
+98	lineage|3_Bar20|Myeloid	lineage	3_Bar20	Myeloid	1187	5753024
+99	lineage|3_Bar20|Lymphoid	lineage	3_Bar20	Lymphoid	1108	3617338

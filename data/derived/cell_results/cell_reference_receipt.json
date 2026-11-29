@@ -1,0 +1,31 @@
+{
+  "inputs_relative_to_handoff_workspace_sha256": {
+    "project/ajrcmb_submission/intersection_colocalization/data_audit/control_barcode_index.tsv": "610263f03770bcbfb0705ab7d193bc9c6f9dcc55668fb8532d35f1a728e66601",
+    "project/ajrcmb_submission/intersection_colocalization/data_audit/proposed_author_lineage_map.tsv": "33435a7856d4aa5af5abe2d720db2e23197899e10bc3ce04272352fca3a721c0",
+    "project/ajrcmb_submission/intersection_colocalization/method_review/independent_shared_mapping.tsv": "f94536a6238111deb2b3186e18e39557b16d6494b090f6479647226afcfc1461",
+    "project/ajrcmb_submission/intersection_colocalization/results/human_column_qc.tsv.gz": "4f8a40571a7ee4b78656986220df91560473f8ce34ae027c0da0c85e78a8a728",
+    "project/ajrcmb_submission/intersection_colocalization/results/human_pseudobulk_library_qc.tsv": "2d43b72ee9611db3c4992e82cb798e18d37b6bfe3f050959777b501738de80ba",
+    "project/ajrcmb_submission/intersection_colocalization/results/human_pseudobulk_raw_counts.tsv": "385455a9dba446a1d2f077e153cd1e99878554a393bc142be3a01445ddac3f9d",
+    "project/ajrcmb_submission/intersection_colocalization/results/human_pseudobulk_raw_detected_cells.tsv": "64a1a61d9e7890cad51eba187ef0181a03a0df6969f8c5651aeb50e84b847ac7",
+    "project/ajrcmb_submission/intersection_colocalization/results/human_shared_program_scores.tsv": "5dc77af96429381bbe35971f9d5c58198316f0c379f02c0e14073555e5e73e9c",
+    "project/ajrcmb_submission/intersection_colocalization/results/rat_pseudobulk_columns.tsv": "bedb550a9bd895d9347d147509429134b57a77f0b260688559575636e4eb66c5",
+    "project/ajrcmb_submission/intersection_colocalization/results/rat_pseudobulk_counts.npz": "dafe6722d930d24656caa736264b404edbe609622ac032b3e273dad9132f3db0",
+    "project/ajrcmb_submission/intersection_colocalization/results/rat_pseudobulk_features.tsv": "c9fd2fd79893a99d273b7f8c27a5b142366003e6e458748b2ddbd2b7c0df45da",
+    "project/ajrcmb_submission/intersection_colocalization/results/rat_shared_program_scores.tsv": "bfb5a71584831e7ecb1ac7b76e371b489e02d654747e09b932f57c6c1bc62476",
+    "project/ajrcmb_submission/intersection_colocalization/source_research/travaglini_canonical_type_coverage_frozen.tsv": "cc54a50078d1aca8c30eb196b3247b22d1382db0e13c7fa4ecfca0f1120ac2a1",
+    "project/ajrcmb_submission/intersection_colocalization/source_research/travaglini_lung_cells_frozen.tsv": "0aaa101b40eb7294957f19b203c1dd4d64694f968f4807d2ec2830488c2209ff",
+    "project/ajrcmb_submission/reference/inputs/GSE307675_cell_metadata.tsv.gz": "e03c6fdfcb2bded0c852d0414f797573f20729aa82219a812dfbdcb16cee2f37",
+    "project/ajrcmb_submission/reference/inputs/GSM9285300_filtered_feature_bc_matrix_libA_1.h5": "79eec8f9b11835e73f2a10aef40792b9784544350593d0474d227121d35ed132",
+    "project/ajrcmb_submission/reference/inputs/GSM9285302_filtered_feature_bc_matrix_libB_1.h5": "40ac423a647e629f7d0a75a13a98d6dba735ab90b734cb699630623cc0eff9a6",
+    "project/ajrcmb_submission/reference/inputs/GSM9285304_filtered_feature_bc_matrix_libA_2.h5": "6c912cbf0c0b94ec1e18b759f8644b16a43f468820b2274dd0070deecb64fd52",
+    "project/ajrcmb_submission/reference/inputs/GSM9285306_filtered_feature_bc_matrix_libB_2.h5": "14ed8a5135aee557f243c54ae628fc5e805e7026b652e65bcc8c845661416fa4",
+    "tmp/intersection_sources/trav10x_exprMatrix.tsv.gz": "f29a2418f7404c94f8c904c4db769f9697d94c0eab8b2136255afadc9fa1107a"
+  },
+  "rat_units": 4,
+  "human_donors": 3,
+  "rat_eligible_fine_types": 20,
+  "human_eligible_fine_types": 25,
+  "checks": "Rat 100 and human 15 frozen pseudobulk columns reproduced for gene and library counts; human detection reproduced",
+  "absence_of_training_contrast": true,
+  "new_p_or_q": false
+}

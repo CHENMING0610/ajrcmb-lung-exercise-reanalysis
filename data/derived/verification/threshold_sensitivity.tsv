@@ -1,0 +1,33 @@
+family	result	q_value	meets_original_q_lt_0_05	meets_post_hoc_q_le_0_10
+preserved original family per layer	Cyp4b1 | RNA20	0.0053963464887672	True	True
+preserved original family per layer	Cyp4b1 | protein24	0.000512181212430634	True	True
+preserved original family per layer	Cyp4b1 | protein20	0.00176042204940273	True	True
+preserved original family per layer	Fads1 | RNA20	0.000958156699398008	True	True
+preserved original family per layer	Fads1 | protein24	0.0808831116700452	False	True
+preserved original family per layer	Fads1 | protein20	0.0431437914083827	True	True
+original exploratory program BH12	PI Metabolism | female_training	0.020110848889964	True	True
+original exploratory program BH12	PI Metabolism | male_training	0.00129269490916435	True	True
+original exploratory program BH12	PI Metabolism | equal_sex_average_training	0.000572008085692028	True	True
+original exploratory program BH12	PI Metabolism | male_minus_female_training_interaction	0.729415745422676	False	False
+original exploratory program BH12	Cholesterol biosynthesis | female_training	0.702840290074676	False	False
+original exploratory program BH12	Cholesterol biosynthesis | male_training	0.0372809398985887	True	True
+original exploratory program BH12	Cholesterol biosynthesis | equal_sex_average_training	0.158217237768925	False	False
+original exploratory program BH12	Cholesterol biosynthesis | male_minus_female_training_interaction	0.648973914990142	False	False
+original exploratory program BH12	Metabolism of lipids | female_training	0.772676471239359	False	False
+original exploratory program BH12	Metabolism of lipids | male_training	0.0477391817932258	True	True
+original exploratory program BH12	Metabolism of lipids | equal_sex_average_training	0.0956519879152807	False	True
+original exploratory program BH12	Metabolism of lipids | male_minus_female_training_interaction	0.158217237768925	False	False
+original exploratory conditions BH6	PI_to_cholesterol	0.326006831428375	False	False
+original exploratory conditions BH6	Cyp4b1	0.415785884247237	False	False
+original exploratory conditions BH6	Crat	0.415785884247237	False	False
+original exploratory conditions BH6	Gpd2	0.415785884247237	False	False
+original exploratory conditions BH6	Fads1	0.89726128517574	False	False
+original exploratory conditions BH6	Glb1	0.415785884247237	False	False
+new post hoc PI–gene BH4	Cyp4b1 | RNA20	0.880913319525292	False	False
+new post hoc PI–gene BH4	Fads1 | RNA20	0.880913319525292	False	False
+new post hoc PI–gene BH4	Cyp4b1 | protein20	0.880913319525292	False	False
+new post hoc PI–gene BH4	Fads1 | protein20	0.880913319525292	False	False
+new post hoc sex interaction BH4	Cyp4b1 | RNA20 | male_minus_female	0.746473088108508	False	False
+new post hoc sex interaction BH4	Fads1 | RNA20 | male_minus_female	0.671879179508034	False	False
+new post hoc sex interaction BH4	Cyp4b1 | protein20 | male_minus_female	0.229183338284778	False	False
+new post hoc sex interaction BH4	Fads1 | protein20 | male_minus_female	0.746473088108508	False	False

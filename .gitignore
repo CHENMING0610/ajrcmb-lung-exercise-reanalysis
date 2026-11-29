@@ -1,0 +1,8 @@
+replay/
+__pycache__/
+.DS_Store
+.venv/
+.env
+data/upstream/
+data/frozen/workspace/tmp/
+data/frozen/workspace/project/ajrcmb_submission/reference/inputs/

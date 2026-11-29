@@ -1,0 +1,5 @@
+Cyp4b1 RNA20 HC3 links and interaction verify independently via sandwich
+Fads1 RNA20 HC3 links and interaction verify independently via sandwich
+Cyp4b1 protein20 HC3 links and interaction verify independently via sandwich
+Fads1 protein20 HC3 links and interaction verify independently via sandwich
+Both BH4 families verify; deterministic R rerun passed with identical tables.
