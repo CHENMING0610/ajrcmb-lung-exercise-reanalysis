@@ -15,7 +15,13 @@ AJRCMB_PYTHON=.venv/bin/python sh reproduce.sh
 AJRCMB_PYTHON=.venv/bin/python sh reproduce.sh with-cages
 ```
 
-The last command also refits all eight registered-cage sensitivity subsets for RNA20. Either command uses the inputs in the repository and writes regenerations into `replay/`. It verifies input SHA256 hashes, refits the original rat RNA20 and both protein models, confirms all 10,344 feature-level q values and effective sample counts in each protein model, and recalculates the fixed programs and conditional models. It checks the strict cross-layer intersection against the refits, reruns the candidate follow-up and mouse contrasts, verifies the main baseline cell summaries from their frozen pseudobulk inputs, and rebuilds Figure 1. Key checks are 167 RNA20, 104 protein24 and 60 protein20 features at the original q < 0.05 threshold, with two dual decreases among the 308 broad-lipid members.
+The last command also refits all eight registered-cage sensitivity subsets for RNA20. Either command uses the inputs in the repository and writes regenerations into `replay/`. It verifies input SHA256 hashes, refits the original rat RNA20 and both protein models, confirms all 10,344 feature-level q values and effective sample counts in each protein model, and recalculates the fixed programs and conditional models. It checks the strict cross-layer intersection against the refits, reruns the candidate follow-up and mouse contrasts, verifies the main baseline cell summaries from their frozen pseudobulk inputs, and rebuilds Figures 1 and 2. Key checks are 167 RNA20, 104 protein24 and 60 protein20 features at the original q < 0.05 threshold, with two dual decreases among the 308 broad-lipid members.
+
+## Figure and table sources
+
+- **Figure 1.** `replay/gene/original_gene_effects.tsv` provides the rat DESeq2 RNA and limma protein estimates, pointwise intervals and original-family q values.
+- **Figure 2.** `data/derived/figure_2_source.tsv` contains the four plotted estimates and their limits. The replay refits rat contrasts from the raw lung count matrix and takes the mouse contrasts from the refit wheel-access model. Within each cohort, features with CPM ≥ 1 in at least three samples are used to estimate TMM factors with the original library sizes. Expression is log₂ CPM with a prior count of 0.5. The rat estimates weight sexes equally. The mouse estimates weight sex and sampling-phase strata equally. Intervals are pointwise HC3 t intervals. The mouse contrast compares individual housing with wheel access against sedentary group housing. The regenerated source, PDF and PNG are written under `replay/figures/`.
+- **Supplementary Table S1.** `data/derived/mouse_results/mouse_wheel_contrasts.tsv` contains all twelve mouse estimates for both genes and the PI score, with interval limits. The corresponding replay is `replay/mouse/mouse_wheel_contrasts.tsv`.
 
 ## Original inputs and derived results
 
