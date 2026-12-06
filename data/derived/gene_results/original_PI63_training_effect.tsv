@@ -1,2 +1,0 @@
-pathway_id	pathway_name	contrast	estimate	SE_HC3	CI95_low	CI95_high	p_HC3_t	n	df	design_rank	max_leverage	condition_number	q_BH12_exploratory
-R-RNO-1483255	PI Metabolism	equal_sex_average_training	-0.250707443933604	0.0455138246154921	-0.347192441923812	-0.154222445943395	4.76673404743357e-05	20	16	4	0.2	6.85410196624968	0.000572008085692028

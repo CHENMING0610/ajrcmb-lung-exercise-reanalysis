@@ -1,1 +1,0 @@
-The supplied analysis scripts were executed in a fresh output tree against the SHA256-verified original handoff. The 16 emitted result TSVs that have matching packaged counterparts were byte-identical. The 12 mouse contrasts and intervals were also checked via stats::lm and sandwich::vcovHC.

@@ -1,1 +1,0 @@
-All 12 wheel-access estimates and working pointwise intervals reproduced with stats::lm and sandwich::vcovHC.

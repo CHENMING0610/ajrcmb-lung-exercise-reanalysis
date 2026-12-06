@@ -1,0 +1,4 @@
+PASS: matched RNA20 and protein24 identity checks, including 4 protein-only animals.
+PASS: original Figure 1 and Table 1/S2 model columns and testing denominators.
+PASS: Table S12 target and all-gene family values at numerical tolerance 1e-8.
+PASS: S5 paired leave-one-rat-out and registration cage sensitivity values.

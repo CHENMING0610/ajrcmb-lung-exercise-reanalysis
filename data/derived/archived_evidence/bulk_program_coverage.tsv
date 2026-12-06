@@ -1,5 +1,0 @@
-program	frozen_members	RNA_test_eligible	no_eligible_unique_protein_feature	one_eligible_unique_protein_feature	multiple_eligible_unique_protein_features	primary_gene_denominator	primary_common_background
-PI	63	63	4	57	2	57	8753
-cholesterol	24	24	6	18	0	18	8753
-lipid	403	402	86	309	8	308	8753
-lipid_outside_PI_cholesterol	316	315	76	234	6	233	8753

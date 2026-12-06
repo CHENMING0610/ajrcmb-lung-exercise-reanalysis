@@ -1,0 +1,25 @@
+pid	viallabel	sex	training	tmt_plex	registered_cage	matched20
+10025707	90223016609	male	8w	S1	university of iowa|1|18	TRUE
+10026517	90231016609	male	control	S1	university of iowa|1|22	FALSE
+10044760	90254016609	female	8w	S1	university of iowa|1|32	TRUE
+10043527	90245016609	female	control	S1	university of iowa|1|28	TRUE
+10026789	90232016609	male	control	S2	university of iowa|1|22	TRUE
+10044922	90256016609	female	control	S2	university of iowa|1|33	FALSE
+10045309	90259016609	female	8w	S2	university of iowa|1|35	TRUE
+10027165	90234016609	male	8w	S2	university of iowa|1|24	FALSE
+10044337	90252016609	female	control	S3	university of iowa|1|31	TRUE
+10024735	90218016609	male	8w	S3	university of iowa|1|14	TRUE
+10023259	90217016609	male	control	S3	university of iowa|1|13	TRUE
+10044841	90255016609	female	8w	S3	university of iowa|1|33	FALSE
+10026193	90227016609	male	8w	S4	university of iowa|1|20	TRUE
+10046119	90265016609	female	control	S4	university of iowa|1|38	TRUE
+10044256	90251016609	female	8w	S4	university of iowa|1|31	TRUE
+10027599	90239016609	male	control	S4	university of iowa|1|26	TRUE
+10026355	90229016609	male	control	S5	university of iowa|1|21	TRUE
+10046461	90267016609	female	8w	S5	university of iowa|1|39	TRUE
+10043950	90248016609	female	control	S5	university of iowa|1|29	TRUE
+10025979	90225016609	male	8w	S5	university of iowa|1|19	TRUE
+10046380	90266016609	female	control	S6	university of iowa|1|39	TRUE
+10025626	90222016609	male	8w	S6	university of iowa|1|17	TRUE
+10027327	90237016609	male	control	S6	university of iowa|1|25	TRUE
+10045228	90258016609	female	8w	S6	university of iowa|1|35	TRUE

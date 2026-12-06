@@ -1,0 +1,65 @@
+pid	viallabel	registration.sex	key.intervention	key.sacrificetime	calculated.variables.deathtime_after_train
+10043950	90248015803	female	control	8 weeks of training or control time (phase 1b)	179716
+10026355	90229015803	male	control	8 weeks of training or control time (phase 1b)	182221
+10046380	90266015803	female	control	8 weeks of training or control time (phase 1b)	181366
+10025626	90222015803	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	180624
+10027599	90239015803	male	control	8 weeks of training or control time (phase 1b)	181216
+10045228	90258015803	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	177754
+10044337	90252015803	female	control	8 weeks of training or control time (phase 1b)	189183
+10023259	90217015803	male	control	8 weeks of training or control time (phase 1b)	169279
+10043527	90245015803	female	control	8 weeks of training or control time (phase 1b)	181461
+10026193	90227015803	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	182046
+10024735	90218015803	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	179539
+10044760	90254015803	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	179840
+10027327	90237015803	male	control	8 weeks of training or control time (phase 1b)	178300
+10025979	90225015803	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	178945
+10045309	90259015803	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	178956
+10044256	90251015803	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	181010
+10025707	90223015803	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	182114
+10026789	90232015803	male	control	8 weeks of training or control time (phase 1b)	177320
+10046119	90265015803	female	control	8 weeks of training or control time (phase 1b)	180112
+10046461	90267015803	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	182558
+10046380	90266016603	female	control	8 weeks of training or control time (phase 1b)	181366
+10045309	90259016603	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	178956
+10045228	90258016603	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	177754
+10044760	90254016603	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	179840
+10026789	90232016603	male	control	8 weeks of training or control time (phase 1b)	177320
+10027599	90239016603	male	control	8 weeks of training or control time (phase 1b)	181216
+10027327	90237016603	male	control	8 weeks of training or control time (phase 1b)	178300
+10024735	90218016603	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	179539
+10044337	90252016603	female	control	8 weeks of training or control time (phase 1b)	189183
+10044256	90251016603	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	181010
+10046461	90267016603	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	182558
+10025707	90223016603	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	182114
+10026193	90227016603	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	182046
+10025626	90222016603	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	180624
+10043950	90248016603	female	control	8 weeks of training or control time (phase 1b)	179716
+10025979	90225016603	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	178945
+10046119	90265016603	female	control	8 weeks of training or control time (phase 1b)	180112
+10043527	90245016603	female	control	8 weeks of training or control time (phase 1b)	181461
+10026355	90229016603	male	control	8 weeks of training or control time (phase 1b)	182221
+10023259	90217016603	male	control	8 weeks of training or control time (phase 1b)	169279
+10025707	90223016609	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	182114
+10026517	90231016609	male	control	8 weeks of training or control time (phase 1b)	175693
+10044760	90254016609	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	179840
+10043527	90245016609	female	control	8 weeks of training or control time (phase 1b)	181461
+10026789	90232016609	male	control	8 weeks of training or control time (phase 1b)	177320
+10044922	90256016609	female	control	8 weeks of training or control time (phase 1b)	177756
+10045309	90259016609	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	178956
+10027165	90234016609	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	186332
+10044337	90252016609	female	control	8 weeks of training or control time (phase 1b)	189183
+10024735	90218016609	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	179539
+10023259	90217016609	male	control	8 weeks of training or control time (phase 1b)	169279
+10044841	90255016609	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	181029
+10026193	90227016609	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	182046
+10046119	90265016609	female	control	8 weeks of training or control time (phase 1b)	180112
+10044256	90251016609	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	181010
+10027599	90239016609	male	control	8 weeks of training or control time (phase 1b)	181216
+10026355	90229016609	male	control	8 weeks of training or control time (phase 1b)	182221
+10046461	90267016609	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	182558
+10043950	90248016609	female	control	8 weeks of training or control time (phase 1b)	179716
+10025979	90225016609	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	178945
+10046380	90266016609	female	control	8 weeks of training or control time (phase 1b)	181366
+10025626	90222016609	male	training (phase 1b)	8 weeks of training or control time (phase 1b)	180624
+10027327	90237016609	male	control	8 weeks of training or control time (phase 1b)	178300
+10045228	90258016609	female	training (phase 1b)	8 weeks of training or control time (phase 1b)	177754

@@ -1,45 +1,77 @@
-# Rat lung exercise multi-omics reanalysis
+# Paired lung–heart Fads1 RNA reanalysis
 
-Analysis files for the AJRCMB research letter on Cyp4b1 and Fads1. The rat comparison is eight-week treadmill training minus sedentary control. The protein20 model is restricted to the 20 animals also assayed by RNA-seq. Protein24 includes those same 20 animals.
+This repository documents the core analyses for *Paired lung–heart contrasts in Fads1 RNA after endurance training in rats*. The work reuses the MoTrPAC young-adult rat cohort. It estimates the difference between lung and heart training contrasts at the terminal endpoint, using both tissues from the same rat.
 
-**Repository status.** Private during preparation and peer review. Release a public version after acceptance, once the author group confirms attribution and what can be redistributed.
+For *Fads1*, the equal-sex-weighted paired lung-minus-heart training contrast was
+−0.333 log₂ CPM (pointwise 95% HC3 interval −0.503 to −0.162). The two broader
+testing families yielded BH q = 0.0594 (308 lipid candidates, 295 testable) and
+q = 0.128 (13,864 genes). These exploratory estimates use candidates screened in
+the same cohort. See the [paired estimates](results/S5_paired_RNA.tsv) and
+[multiplicity results](results/S12_candidates.tsv).
 
-## Reproduce the main results
+## Reproduce the core analysis
 
-The checked environment used R 4.5.3 with DESeq2 1.50.2, limma 3.66.0, edgeR 4.8.2, statmod 1.5.1 and sandwich 3.1.1, plus Python 3.13. Install R and these R packages in a compatible environment. Install the Python packages in an isolated environment.
+Run these commands from the repository root. Use a new directory name for each replay.
+
+```sh
+# macOS
+shasum -a 256 -c SHA256SUMS.txt
+# Linux
+# sha256sum -c SHA256SUMS.txt
+
+Rscript --vanilla run_core.R replay
+cat replay/verification.txt
+```
+
+We tested R 4.5.3, Bioconductor 3.22, edgeR 4.8.2, DESeq2 1.50.2, limma 3.66.0 and statmod 1.5.1. On R 4.5.x, install the dependencies from the repository root with:
+
+```sh
+Rscript -e 'if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager", repos = "https://cloud.r-project.org"); BiocManager::install(version = "3.22", ask = FALSE); BiocManager::install(c("edgeR", "DESeq2", "limma", "statmod"), ask = FALSE, update = FALSE)'
+```
+
+The analysis runs offline once the dependencies are available. It fits the models from [frozen inputs](inputs/) and checks numerical agreement with [archived results](expected/) at a tolerance of 10⁻⁸. The repository includes a [reference replay](results/) and its [R session information](results/session_info.txt).
+
+| Output | Result files |
+| --- | --- |
+| Rat identities and group assignments | [RNA20 lung, heart and protein crosswalk](results/crosswalk_rna20_lung_heart_protein.tsv) and [four additional protein animals](results/crosswalk_protein_only4.tsv) |
+| Recorded RNA technical batches | [Extraction, library, sequencing and lane balance](results/rna_batch_balance.tsv) |
+| Figure 1 and Table S5 | [Tissue estimates](results/Figure1_source.tsv), [paired and sex-specific contrasts](results/S5_paired_RNA.tsv), [per-animal values including Figure S4](results/Figure1_animal_values.tsv) |
+| Table S5 sensitivity analyses | [Normalization and prior-count sensitivity](results/S5_normalization_sensitivity.tsv), [leave-one-rat and registration-cage restrictions](results/S5_influence.tsv) |
+| Table S12 | [Candidate results](results/S12_candidates.tsv), [frozen 308-member lipid family](results/S12_lipid308.tsv), [13,864-gene RNA family](results/S12_dual_tissue.tsv) |
+| Table S2, formerly Table 1 in the working draft | [Candidate results](results/S2_Table1_candidates.tsv), [RNA20 results](results/S2_RNA20_all_features.tsv), [protein20 results](results/S2_protein20_all_features.tsv), [protein24 results](results/S2_protein24_all_features.tsv) |
+
+## Sample and model definitions
+
+The source protocol planned to select six animals per sex-by-training cell for protein profiling and to use a subset of five for genomic and metabolomic assays. The archived 24 lung protein samples and 20 paired RNA samples match those planned per-cell totals. Four animals have lung protein measurements without released lung or heart RNA metadata rows. The original roster identifying how these four animals were chosen for assay-specific subsampling was unavailable. The RNA20 animals contribute paired terminal lung and heart samples and endpoint lung protein measurements. [MoTrPAC supplementary methods, Selection of animals for molecular assays](https://static-content.springer.com/esm/art:10.1038%2Fs41586-023-06877-w/MediaObjects/41586_2023_6877_MOESM1_ESM.pdf)
+
+The RNA tissue comparison uses separate trimmed mean of M values (TMM) normalization in each tissue, with a background of genes at CPM ≥1 in at least three libraries and fixed original library sizes. The outcome is each rat’s lung minus heart log₂ CPM. The model estimates a male and a female trained-minus-control difference for that outcome and weights them equally. HC3 t intervals are pointwise and treat the candidate list as fixed for computation. Candidate selection used the same lung observations. The two-candidate BH adjustment addresses the final two tests. The broader comparisons keep the original 308-member lipid denominator, with 295 testable comparisons, and separately assess 13,864 genes count-eligible in both tissues. These are same-cohort, post hoc comparisons.
+
+The original lung RNA fit in Table S2 uses a sex-plus-training DESeq2 Wald model and BH with a denominator of 15,893, of which 15,886 gave valid P values. The two lung protein fits use limma robust empirical Bayes and the same 10,344 features in the matched 20-animal and complete 24-animal groups. Protein estimates retain the source standardized common-reference TMT scale.
+
+Both arms share their recorded extraction plate, library batch, sequencing batch and lane pair within each tissue. Lung and heart use different recorded technical batches. A fixed additive tissue offset cancels in the direct contrast. A technical effect associated with training within a tissue could influence the contrast. Collection dates partially overlap across arms within sex. Registration cage records support sensitivity checks for observed registration overlap. Animal allocation-block and intervention-period cage histories remain unavailable.
+
+## Reproduce the figures
+
+The Python renderer recreates Figure 1 and Figures S1–S4 from the [figure input tables](figures/data/), with selection rules in [the figure guide](figures/README.md). The core R replay independently regenerates the RNA estimates for Figure 1 and the individual rat expression contrasts used in Figure S4. Figures S1–S3 use archived derived plotting tables from the external mouse, lipid and feeding analyses.
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-AJRCMB_PYTHON=.venv/bin/python sh reproduce.sh
-AJRCMB_PYTHON=.venv/bin/python sh reproduce.sh with-cages
+. .venv/bin/activate
+python -m pip install -r figures/requirements.txt
+python figures/render_figures.py
 ```
 
-The last command also refits all eight registered-cage sensitivity subsets for RNA20. Either command uses the inputs in the repository and writes regenerations into `replay/`. It verifies input SHA256 hashes, refits the original rat RNA20 and both protein models, confirms all 10,344 feature-level q values and effective sample counts in each protein model, and recalculates the fixed programs and conditional models. It checks the strict cross-layer intersection against the refits, reruns the candidate follow-up and mouse contrasts, verifies the main baseline cell summaries from their frozen pseudobulk inputs, and rebuilds Figures 1 and 2. Key checks are 167 RNA20, 104 protein24 and 60 protein20 features at the original q < 0.05 threshold, with two dual decreases among the 308 broad-lipid members.
+The tested version is Python 3.13 with Matplotlib 3.10.6. The script creates five 600 dpi PNGs and a vector Figure 1 PDF in `figures/`.
 
-## Figure and table sources
+## Check the external context
 
-- **Figure 1.** `replay/gene/original_gene_effects.tsv` provides the rat DESeq2 RNA and limma protein estimates, pointwise intervals and original-family q values.
-- **Figure 2.** `data/derived/figure_2_source.tsv` contains the four plotted estimates and their limits. The replay refits rat contrasts from the raw lung count matrix and takes the mouse contrasts from the refit wheel-access model. Within each cohort, features with CPM ≥ 1 in at least three samples are used to estimate TMM factors with the original library sizes. Expression is log₂ CPM with a prior count of 0.5. The rat estimates weight sexes equally. The mouse estimates weight sex and sampling-phase strata equally. Intervals are pointwise HC3 t intervals. The mouse contrast compares individual housing with wheel access against sedentary group housing. The regenerated source, PDF and PNG are written under `replay/figures/`.
-- **Supplementary Table S1.** `data/derived/mouse_results/mouse_wheel_contrasts.tsv` contains all twelve mouse estimates for both genes and the PI score, with interval limits. The corresponding replay is `replay/mouse/mouse_wheel_contrasts.tsv`.
+- [Table S1 mouse wheel-access RNA](context/S1_mouse_wheel/README.md) gives a
+  replay of the endpoint contrast. Wheel access and housing differ together.
+- [Table S10 rat lung cell reference](context/S10_lung_atlas/README.md) checks
+  the reported baseline capillary endothelial ranks and transcript fractions from
+  frozen lineage-level counts. The four control labels have unresolved animal
+  identities in the public record.
 
-## Original inputs and derived results
+## Provenance and scope
 
-- `data/frozen/` contains native MoTrPAC lung count and standardized protein matrices, the original GSE344069 lung count slice, selected sample metadata, and the frozen rosters, eligibility and model reference tables. These processed research inputs are the starting point for the reported reanalysis.
-- `data/derived/` contains the candidate estimates and diagnostics, mouse results, the baseline cell reference, and supporting analysis tables. The original per-feature model tables are preserved under `data/frozen/workspace/analysis_primary` and `data/frozen/workspace/analysis_followup`.
-- `data/upstream_sources.tsv` identifies the exact original public assets by URL, byte size and SHA256. The full mouse workbook includes other tissues and can be retrieved with `python3 scripts/fetch_inputs.py mouse-original`. The deposited sequencing reads and mass spectrometer files stay available at their original accessions. The replay starts at the deposited count and reference-ratio matrices.
-
-The default baseline cell check uses per-unit pseudobulk measurements, with both reference species and the original score summaries frozen. To rerun the candidate cell localization from original cell matrices, retrieve the pinned sources (about 275 MiB), then run:
-
-```sh
-.venv/bin/python scripts/fetch_inputs.py cell-reference
-.venv/bin/python scripts/two_gene_cell_reference.py data/frozen replay/cell_reference
-```
-
-The old early-exploration, RNA50 and pathway sensitivity branches are historical context. Supporting result tables are included where cited. Those branches use separate execution environments and are outside the standalone entry point.
-
-## Source attribution
-
-MoTrPAC rat data use `MotrpacRatTraining6moData` 2.0.0 at commit `f831a4fe421ec11687640452484a8247137aa74a`. Its documentation identifies the package data as CC BY 4.0. Public accessions are GSE242354 for RNA and MSV000092911 for global proteomics. [Pinned data package and license](https://github.com/MoTrPAC/MotrpacRatTraining6moData/blob/f831a4fe421ec11687640452484a8247137aa74a/README.md#licenses) · [MoTrPAC lung study](https://doi.org/10.1165/rcmb.2025-0249OC) · [Proteomics deposit](https://doi.org/10.25345/C5R78603Q)
-
-Mouse lung counts are a lossless selection of the 24 lung libraries in the author-provided workbook at GSE344069. The wheel-access contrast includes the difference in housing. Baseline cell references are Cober et al. and Travaglini et al. [Mouse study](https://doi.org/10.1016/j.cell.2026.09.044) · [GSE344069](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE344069) · [Rat reference GSE307675](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307675) · [Human lung atlas](https://doi.org/10.1038/s41586-020-2922-4)
+See [provenance and attribution](PROVENANCE.md), the [source inventory](references/source_manifest.tsv) and the [supplement coverage map](references/supplement_coverage.tsv). The core workflow starts from released MoTrPAC RNA count matrices and processed TMT quantities. Raw-read alignment, original mass-spectrometry quantification and the upstream workflows of other ancillary analyses fall outside this replay. The S10 audit starts from frozen aggregated counts.

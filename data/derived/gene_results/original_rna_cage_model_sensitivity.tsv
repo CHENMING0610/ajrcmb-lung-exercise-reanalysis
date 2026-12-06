@@ -1,3 +1,0 @@
-gene	gene_id	primary_log2FoldChange	primary_padj_fixed_family	primary_significant	sensitivity_valid_fits	sensitivity_same_effect_direction	sensitivity_FDR_lt_0_05	sensitivity_min_log2FC	sensitivity_max_log2FC	sensitivity_min_FDR	sensitivity_max_FDR
-Cyp4b1	ENSRNOG00000055078	-0.130930436024694	0.0053963464887672	TRUE	8	8	8	-0.156999795067347	-0.104079701995463	0.00213499421561986	0.0318020566206971
-Fads1	ENSRNOG00000020480	-0.222220575659798	0.000958156699398008	TRUE	8	8	8	-0.259976264736442	-0.220423584609683	2.94571135455437e-05	0.00901335338551178

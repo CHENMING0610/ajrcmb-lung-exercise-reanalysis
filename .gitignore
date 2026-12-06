@@ -1,8 +1,9 @@
-replay/
-__pycache__/
 .DS_Store
+.Rhistory
+.RData
+.Rproj.user/
 .venv/
-.env
-data/upstream/
-data/frozen/workspace/tmp/
-data/frozen/workspace/project/ajrcmb_submission/reference/inputs/
+__pycache__/
+replay*/
+figures/Figure_*.png
+figures/Figure_*.pdf
