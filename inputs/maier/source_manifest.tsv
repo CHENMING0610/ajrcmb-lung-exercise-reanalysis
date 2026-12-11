@@ -1,0 +1,3 @@
+path	bytes	sha256	source	derivation
+GSE344069_metadata_chronicRW_RNAseq.csv.gz	2232	f1cbb90d0ba6f3caa62e2d33b66a2dc3e71dce652524e0e52efac807ff32fea8	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE344nnn/GSE344069/suppl/GSE344069_metadata_chronicRW_RNAseq.csv.gz	Released library metadata
+maier_three_organ_counts.tsv.gz	2381922	8619ddb277702bc88479baeb75af5d39f7bd75bc1d861f8fada474cde286c5f6	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE344nnn/GSE344069/suppl/GSE344069_raw_counts_chronicRW_RNAseq.xlsx	All genes for the 72 lung, heart and liver libraries selected by analysis/maier_descriptive.R

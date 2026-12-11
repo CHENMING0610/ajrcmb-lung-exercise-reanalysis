@@ -1,0 +1,7 @@
+Var1	Var2	Freq
+Ensembl_116_one_to_one_high_confidence	background	218
+exact_symbol_sensitivity	background	255
+Ensembl_116_one_to_one_high_confidence	below_expression_threshold	36
+exact_symbol_sensitivity	below_expression_threshold	41
+Ensembl_116_one_to_one_high_confidence	no_unique_mapping	54
+exact_symbol_sensitivity	no_unique_mapping	12

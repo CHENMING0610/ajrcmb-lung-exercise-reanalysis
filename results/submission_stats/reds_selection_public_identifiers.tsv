@@ -1,0 +1,37 @@
+public_id	sex	original_arm	zt	target_organ_coverage	number_of_tissues	public_tissues
+31	female	Control	ZT05	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+32	female	Control	ZT17	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+33	male	Control	ZT05	three_target_organs	10	Brown adipose tissue,Gastrocnemius,Gastrocnemius tendon,Heart,Liver,Lung,Pituitary,Quadriceps,Spleen,Testis
+34	male	Control	ZT17	three_target_organs	9	Brown adipose tissue,Gastrocnemius,Gastrocnemius tendon,Heart,Liver,Lung,Pituitary,Spleen,Testis
+35	female	Deficient	ZT05	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+36	female	Deficient	ZT17	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+37	male	Deficient	ZT05	three_target_organs	10	Brown adipose tissue,Gastrocnemius,Gastrocnemius tendon,Heart,Liver,Lung,Pituitary,Quadriceps,Spleen,Testis
+38	male	Deficient	ZT17	three_target_organs	8	Gastrocnemius tendon,Heart,Liver,Lung,Pituitary,Quadriceps,Spleen,Testis
+39	female	Control	ZT05	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+41	male	Control	ZT05	three_target_organs	8	Brown adipose tissue,Heart,Liver,Lung,Pituitary,Quadriceps,Spleen,Testis
+43	female	Deficient	ZT05	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+44	female	Deficient	ZT17	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+45	male	Deficient	ZT05	three_target_organs	9	Brown adipose tissue,Gastrocnemius tendon,Heart,Liver,Lung,Pituitary,Quadriceps,Spleen,Testis
+47	female	Control	ZT05	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+48	female	Control	ZT17	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+49	male	Control	ZT05	three_target_organs	9	Brown adipose tissue,Gastrocnemius,Gastrocnemius tendon,Heart,Liver,Lung,Pituitary,Quadriceps,Testis
+50	male	Control	ZT17	three_target_organs	8	Brown adipose tissue,Gastrocnemius,Heart,Liver,Lung,Pituitary,Spleen,Testis
+53	male	Deficient	ZT05	three_target_organs	10	Brown adipose tissue,Gastrocnemius,Gastrocnemius tendon,Heart,Liver,Lung,Pituitary,Quadriceps,Spleen,Testis
+54	male	Deficient	ZT17	three_target_organs	9	Brown adipose tissue,Gastrocnemius,Gastrocnemius tendon,Heart,Liver,Lung,Pituitary,Spleen,Testis
+56	female	Control	ZT17	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+58	male	Control	ZT17	three_target_organs	10	Brown adipose tissue,Gastrocnemius,Gastrocnemius tendon,Heart,Liver,Lung,Pituitary,Quadriceps,Spleen,Testis
+59	female	Deficient	ZT05	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+60	female	Deficient	ZT17	three_target_organs	18	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Heart,Kidney,Liver,Lung,Ovary,Pituitary,Quadriceps,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon,Uterus
+62	male	Deficient	ZT17	three_target_organs	10	Brown adipose tissue,Gastrocnemius,Gastrocnemius tendon,Heart,Liver,Lung,Pituitary,Quadriceps,Spleen,Testis
+73	male	Deficient	ZT05	other_organs_only	8	Adrenal gland,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Kidney,Soleus,Tibialis anterior,Tibialis anterior tendon
+74	male	Deficient	ZT17	other_organs_only	10	Adrenal gland,Brown adipose tissue,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Kidney,Quadriceps,Soleus,Tibialis anterior,Tibialis anterior tendon
+77	male	Control	ZT05	other_organs_only	10	Adrenal gland,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius,Gastrocnemius tendon,Kidney,Soleus,Spleen,Tibialis anterior,Tibialis anterior tendon
+78	male	Control	ZT17	other_organs_only	9	Adrenal gland,Extensor digitorum longus,Extensor digitorum longus tendon,Gastrocnemius tendon,Kidney,Quadriceps,Soleus,Tibialis anterior,Tibialis anterior tendon
+81	male	Deficient	ZT05	other_organs_only	7	Adrenal gland,Extensor digitorum longus,Extensor digitorum longus tendon,Kidney,Soleus,Tibialis anterior,Tibialis anterior tendon
+82	male	Deficient	ZT17	other_organs_only	7	Adrenal gland,Extensor digitorum longus,Extensor digitorum longus tendon,Kidney,Soleus,Tibialis anterior,Tibialis anterior tendon
+85	male	Control	ZT05	other_organs_only	6	Adrenal gland,Extensor digitorum longus,Extensor digitorum longus tendon,Kidney,Soleus,Tibialis anterior
+86	male	Control	ZT17	other_organs_only	8	Adrenal gland,Extensor digitorum longus,Extensor digitorum longus tendon,Kidney,Quadriceps,Soleus,Tibialis anterior,Tibialis anterior tendon
+89	male	Deficient	ZT05	other_organs_only	7	Adrenal gland,Extensor digitorum longus,Extensor digitorum longus tendon,Kidney,Soleus,Tibialis anterior,Tibialis anterior tendon
+90	male	Deficient	ZT17	other_organs_only	7	Adrenal gland,Extensor digitorum longus,Extensor digitorum longus tendon,Kidney,Soleus,Tibialis anterior,Tibialis anterior tendon
+93	male	Control	ZT05	other_organs_only	7	Adrenal gland,Extensor digitorum longus,Extensor digitorum longus tendon,Kidney,Soleus,Tibialis anterior,Tibialis anterior tendon
+94	male	Control	ZT17	other_organs_only	7	Adrenal gland,Extensor digitorum longus,Extensor digitorum longus tendon,Kidney,Soleus,Tibialis anterior,Tibialis anterior tendon

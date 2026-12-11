@@ -1,5 +1,0 @@
-cohort	exposure	scope	lung_beta	heart_beta	lung_minus_heart	lower	upper	interval_method	paired_animals	p	q_BH2
-GSE242354	8-week treadmill minus sedentary	same PID lung and heart; equal sex weights	-0.225566922883731	0.107383716610109	-0.33295063949384	-0.503480702076102	-0.162420576911579	within-rat tissue difference with HC3	20	0.000770892697821409	0.00154178539564282
-GSE190389	dark-restricted feeding minus ad libitum	12 ZT equal-weight	0.0268394930652836	0.161374995794515	-0.134535502729231	-0.290230220743262	0.0211592152847987	Bonferroni difference of separate 97.5% intervals; unknown pairing	NA	NA	NA
-GSE344069	single-housed wheel group minus group-housed sedentary	two sampling ZT and sexes equal-weight	0.175407349457872	0.051264117291427	0.124143232166445	-0.112538698316726	0.360825162649616	Bonferroni difference of separate 97.5% intervals; unknown pairing	NA	NA	NA
-GSE344069	single-housed wheel group minus group-housed sedentary	male and two sampling ZT equal-weight	0.156580282200123	0.0837553214205169	0.0728249607796061	-0.283691621089398	0.429341542648611	Bonferroni difference of separate 97.5% intervals; unknown pairing	NA	NA	NA

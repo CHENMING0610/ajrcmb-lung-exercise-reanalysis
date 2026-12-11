@@ -1,0 +1,11 @@
+Tissue	MoTrPAC females	MoTrPAC males	REDs total females	REDs total males	REDs paired-core females	REDs paired-core males	Disposition
+Lung	10	10	12	12	12	12	Retained
+Heart	10	10	12	12	12	12	Retained
+Liver	10	10	12	12	12	12	Retained
+Adrenal gland	10	10	12	12	12	0	REDs overlap restricted to female mice
+Brown adipose tissue	10	10	12	12	12	11	Incomplete REDs animal coverage
+Gastrocnemius	10	10	12	12	12	9	Incomplete REDs animal coverage
+Kidney	10	10	12	12	12	0	REDs overlap restricted to female mice
+Spleen	10	10	12	12	12	11	Incomplete REDs animal coverage
+Ovary	10	0	12	0	12	0	Female-only by anatomy
+Testis	0	10	0	12	0	12	Male-only by anatomy

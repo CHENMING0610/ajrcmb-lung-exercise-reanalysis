@@ -1,9 +1,4 @@
-.DS_Store
-.Rhistory
-.RData
-.Rproj.user/
-.venv/
+/.venv/
+/rebuilt/
 __pycache__/
-replay*/
-figures/Figure_*.png
-figures/Figure_*.pdf
+.DS_Store

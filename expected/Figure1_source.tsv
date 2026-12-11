@@ -1,7 +1,0 @@
-gene	analysis	n_animals	df	unit	estimate	CI95_low	CI95_high	p	q_BH2	replay_source
-Fads1	lung	20	16	TMM log2 CPM	-0.225566922883731	-0.33882728637505	-0.112306559392412	0.00064805689532891	NA	main/replay/cross_tissue/raw_TMM_paired_rna_tissue_training_contrasts.tsv
-Fads1	heart	20	16	TMM log2 CPM	0.107383716610109	-0.0818983183403228	0.296665751560541	0.246601192886911	NA	main/replay/cross_tissue/raw_TMM_paired_rna_tissue_training_contrasts.tsv
-Fads1	paired_diff	20	16	TMM log2 CPM	-0.33295063949384	-0.503480702076102	-0.162420576911579	0.000770892697821409	0.00154178539564282	main/replay/cross_tissue/raw_TMM_paired_rna_tissue_training_contrasts.tsv
-Cyp4b1	lung	20	16	TMM log2 CPM	-0.133907217996276	-0.209684199964469	-0.0581302360280828	0.00176208825071815	NA	main/replay/cross_tissue/raw_TMM_paired_rna_tissue_training_contrasts.tsv
-Cyp4b1	heart	20	16	TMM log2 CPM	-0.0278413601056653	-0.128103525024929	0.0724208048135982	0.564303285702754	NA	main/replay/cross_tissue/raw_TMM_paired_rna_tissue_training_contrasts.tsv
-Cyp4b1	paired_diff	20	16	TMM log2 CPM	-0.10606585789061	-0.247221951620422	0.0350902358392014	0.130740512958516	0.130740512958516	main/replay/cross_tissue/raw_TMM_paired_rna_tissue_training_contrasts.tsv

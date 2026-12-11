@@ -1,0 +1,61 @@
+method	endpoint	contrast	n	rank	df	estimate	se	lower	upper	max_hat	unit_leverage_n	interval_status
+all_20_no_date_adjustment	Lung	female	20	4	16	-0.170985905794726	0.0739917031740016	-0.327841309451698	-0.014130502137754	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Lung	male	20	4	16	-0.280147939972737	0.0770911284652018	-0.443573831729064	-0.116722048216409	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Lung	equal_sex	20	4	16	-0.225566922883731	0.0534270863575486	-0.33882728637505	-0.112306559392413	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Lung	male_minus_female	20	4	16	-0.109162034178011	0.106854172715097	-0.335682761160648	0.117358692804627	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Heart	female	20	4	16	0.0621954744719759	0.100371622793157	-0.150582860578673	0.274973809522625	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Heart	male	20	4	16	0.152571958748242	0.14769868559778	-0.160535267538506	0.465679185034989	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Heart	equal_sex	20	4	16	0.107383716610109	0.0892879672596531	-0.0818983183403235	0.296665751560541	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Heart	male_minus_female	20	4	16	0.0903764842762659	0.178575934519306	-0.288187585624599	0.468940554177131	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Liver	female	20	4	16	0.38823870612145	0.159052479854206	0.0510625112242368	0.725414901018664	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Liver	male	20	4	16	-0.0433046293523314	0.120206475656094	-0.298130974096396	0.211521715391733	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Liver	equal_sex	20	4	16	0.17246703838456	0.0996836096575458	-0.0388527739739749	0.383786850743094	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Liver	male_minus_female	20	4	16	-0.431543335473782	0.199367219315092	-0.854182960190851	-0.00890371075671309	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Lung_minus_heart	female	20	4	16	-0.233181380266702	0.0932714085148566	-0.430907933443177	-0.0354548270902269	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Lung_minus_heart	male	20	4	16	-0.43271989872098	0.131088902071083	-0.710615956890564	-0.154823840551395	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Lung_minus_heart	equal_sex	20	4	16	-0.332950639493841	0.0804423021372263	-0.503480702076104	-0.162420576911578	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Lung_minus_heart	male_minus_female	20	4	16	-0.199538518454278	0.160884604274453	-0.540598643618804	0.141521606710249	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Lung_minus_liver	female	20	4	16	-0.559224611916177	0.152581025299023	-0.882681936008187	-0.235767287824166	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Lung_minus_liver	male	20	4	16	-0.236843310620406	0.128327068819817	-0.508884543845067	0.0351979226042552	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Lung_minus_liver	equal_sex	20	4	16	-0.398033961268291	0.0996855128305852	-0.609357808173437	-0.186710114363145	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Lung_minus_liver	male_minus_female	20	4	16	0.322381301295771	0.19937102566117	-0.100266392514521	0.745028995106063	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Heart_minus_liver	female	20	4	16	-0.326043231649474	0.121539139726268	-0.583694698017982	-0.0683917652809673	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Heart_minus_liver	male	20	4	16	0.195876588100575	0.209066797980101	-0.247325224828661	0.639078401029811	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Heart_minus_liver	equal_sex	20	4	16	-0.0650833217744498	0.120913903773567	-0.321409347133563	0.191242703584664	0.2	0	Pointwise 95% HC3 with residual t reference
+all_20_no_date_adjustment	Heart_minus_liver	male_minus_female	20	4	16	0.521919819750049	0.241827807547134	0.00926776903182214	1.03457187046828	0.2	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Lung	female	20	8	12	-0.128247302286858				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Lung	male	20	8	12	-0.273835327627553				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Lung	equal_sex	20	8	12	-0.201041314957205				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Lung	male_minus_female	20	8	12	-0.145588025340695				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Heart	female	20	8	12	0.0405633924628977	0.121847529269665	-0.224919567573101	0.306046352498897	0.55345511695645	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Heart	male	20	8	12	0.0825248703030899	0.180328783464484	-0.310377796667611	0.475427537273791	0.55345511695645	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Heart	equal_sex	20	8	12	0.0615441313829938	0.115977773137917	-0.191149728686134	0.314237991452122	0.55345511695645	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Heart	male_minus_female	20	8	12	0.0419614778401922	0.202304734550837	-0.398822673301595	0.48274562898198	0.55345511695645	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Liver	female	20	8	12	0.368877213686767	0.164382216349457	0.0107191317354349	0.727035295638099	0.758311326522287	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Liver	male	20	8	12	-0.053731792046137	0.12733598423824	-0.331173068182718	0.223709484090444	0.758311326522287	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Liver	equal_sex	20	8	12	0.157572710820315	0.0891543980355467	-0.036678035440793	0.351823457081423	0.758311326522287	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Liver	male_minus_female	20	8	12	-0.422609005732904	0.233833071038806	-0.932087500912743	0.0868694894469358	0.758311326522287	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Lung_minus_heart	female	20	8	12	-0.168810694749755				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Lung_minus_heart	male	20	8	12	-0.356360197930643				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Lung_minus_heart	equal_sex	20	8	12	-0.262585446340199				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Lung_minus_heart	male_minus_female	20	8	12	-0.187549503180887				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Lung_minus_liver	female	20	8	12	-0.497124515973625				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Lung_minus_liver	male	20	8	12	-0.220103535581416				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Lung_minus_liver	equal_sex	20	8	12	-0.35861402577752				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Lung_minus_liver	male_minus_female	20	8	12	0.277020980392209				1	1	HC3 unavailable at unit leverage
+organ_specific_QC_adjustment	Heart_minus_liver	female	20	8	12	-0.328313821223869	0.148691686397577	-0.652285175211766	-0.00434246723597259	0.758311326522287	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Heart_minus_liver	male	20	8	12	0.136256662349227	0.187725231718748	-0.272761480971834	0.545274805670287	0.758311326522287	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Heart_minus_liver	equal_sex	20	8	12	-0.0960285794373211	0.110200939944111	-0.336135801228938	0.144078642354295	0.758311326522287	0	Pointwise 95% HC3 with residual t reference
+organ_specific_QC_adjustment	Heart_minus_liver	male_minus_female	20	8	12	0.464570483573096	0.257143873730181	-0.0956978875805533	1.02483885472675	0.758311326522287	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Lung_minus_heart	female	20	8	12	-0.269609939053382	0.130637326142243	-0.554244221285523	0.0150243431787594	0.693711796615491	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Lung_minus_heart	male	20	8	12	-0.435786296570192	0.173402430786253	-0.813597737462763	-0.0579748556776214	0.693711796615491	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Lung_minus_heart	equal_sex	20	8	12	-0.352698117811787	0.112476647628927	-0.597763680703653	-0.107632554919921	0.693711796615491	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Lung_minus_heart	male_minus_female	20	8	12	-0.166176357516811	0.208961821682777	-0.62146505550988	0.289112340476259	0.693711796615491	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Lung_minus_liver	female	20	8	12	-0.596532754671183	0.237854841330376	-1.11477393456027	-0.078291574782096	0.77675614436516	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Lung_minus_liver	male	20	8	12	-0.250419859103154	0.15776783948358	-0.594166451878858	0.0933267336725507	0.77675614436516	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Lung_minus_liver	equal_sex	20	8	12	-0.423476306887168	0.141192234611358	-0.731107759107781	-0.115844854666556	0.77675614436516	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Lung_minus_liver	male_minus_female	20	8	12	0.34611289556803	0.288427191819765	-0.282315970393764	0.974541761529823	0.77675614436516	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Heart_minus_liver	female	20	8	12	-0.266493395514591	0.190265449016193	-0.681046196873468	0.148059405844287	0.711680304148272	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Heart_minus_liver	male	20	8	12	0.212241597731637	0.221563550254364	-0.270503908149192	0.694987103612465	0.711680304148272	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Heart_minus_liver	equal_sex	20	8	12	-0.027125898891477	0.152876769462022	-0.360215765553409	0.305963967770455	0.711680304148272	0	Pointwise 95% HC3 with residual t reference
+paired_QC_metric_differences	Heart_minus_liver	male_minus_female	20	8	12	0.478734993246227	0.277664310304236	-0.126243568385345	1.0837135548778	0.711680304148272	0	Pointwise 95% HC3 with residual t reference

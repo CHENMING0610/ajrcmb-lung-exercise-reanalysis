@@ -1,0 +1,10 @@
+design_feature	count	source_scope
+analysis_animals	20	Frozen library and animal maps
+analysis_libraries	60	Frozen library and animal maps
+overlapping_collection_dates_between_sexes	0	Frozen library and animal maps
+shared_arm_collection_date_blocks	4	Frozen library and animal maps
+animals_in_shared_blocks	11	Frozen library and animal maps
+all_20_date_model_unit_leverage	3	Frozen library and animal maps
+registration_cage_keys	17	PHENO registration metadata
+registration_keys_with_two_analysis_animals	3	PHENO registration metadata
+registration_keys_crossing_analysis_arms	2	PHENO registration metadata

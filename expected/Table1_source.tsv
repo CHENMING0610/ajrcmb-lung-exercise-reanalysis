@@ -1,7 +1,0 @@
-gene	cohort	feature_id	n	unit	estimate	CI95_low	CI95_high	p	q	family_n	replay_source
-Fads1	RNA20	ENSRNOG00000020480	20	DESeq2 log2 fold change	-0.222220575659794	-0.312116003148634	-0.132325148170954	1.26604735971416e-06	0.000958156699425582	15893	main/replay/rat/primary_rna.tsv
-Fads1	protein20	NP_445897.2	20	Standardized log2 common-reference TMT ratio difference	-0.159013	-0.232710720675269	-0.0853152793247316	0.000221057709268055	0.0431437914088446	10344	main/replay/rat/protein20_all_features.tsv
-Fads1	protein24	NP_445897.2	24	Standardized log2 common-reference TMT ratio difference	-0.150103333333333	-0.235477942565085	-0.0647287241015815	0.00134492413063077	0.0808831116700273	10344	main/replay/rat/protein24_all_features.tsv
-Cyp4b1	RNA20	ENSRNOG00000055078	20	DESeq2 log2 fold change	-0.130930436024694	-0.190528730841816	-0.0713321412075725	1.66375749068934e-05	0.00539634648969912	15893	main/replay/rat/primary_rna.tsv
-Cyp4b1	protein20	NP_058695.2	20	Standardized log2 common-reference TMT ratio difference	-0.327841	-0.430899608190229	-0.224782391809771	1.90306889385891e-06	0.00176042204940616	10344	main/replay/rat/protein20_all_features.tsv
-Cyp4b1	protein24	NP_058695.2	24	Standardized log2 common-reference TMT ratio difference	-0.3145225	-0.410794892825066	-0.218250107174934	5.82650188928122e-07	0.000512181212429994	10344	main/replay/rat/protein24_all_features.tsv

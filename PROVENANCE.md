@@ -1,20 +1,15 @@
 # Data provenance and attribution
 
-The MoTrPAC Study Group generated and released the adult rat data used here. Cite the consortium’s 2024 Nature study when reusing the rat data. [MoTrPAC Study Group, *Temporal dynamics of the multi-omic response to endurance exercise training*](https://doi.org/10.1038/s41586-023-06877-w)
+The animal and library identifiers in this archive originate in public records. The included gene-level matrices and metadata are sufficient for the count-level replay. The [MoTrPAC and REDs manifest](inputs/source_manifest.tsv) and the [Maier manifest](inputs/maier/source_manifest.tsv) record the input files, sources, and checksums.
 
-| Material | Provenance and changes | Terms |
-| --- | --- | --- |
-| RNA counts, normalized lung and heart RNA, RNA library metadata, normalized lung TMT measurements and protein metadata | Released copies from MoTrPAC `MotrpacRatTraining6moData` v2.0.0 at the pinned commit `f831a4fe421ec11687640452484a8247137aa74a`. The included upstream R objects retain their original bytes. | MoTrPAC data CC BY 4.0. [Pinned source and license details](https://github.com/MoTrPAC/MotrpacRatTraining6moData/tree/f831a4fe421ec11687640452484a8247137aa74a#licenses) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Phenotype and analysis sample sheets | The six-field phenotype projection retains 64 vials relevant to the core analysis. The separate lung RNA and lung protein sample design files retain the analysis subsets and the fields needed for the replay. The included reconstruction script can recreate the projection from the pinned public PHENO input. | MoTrPAC-derived data attributed under CC BY 4.0. [PHENO fields](https://motrpac.github.io/MotrpacRatTraining6moData/reference/PHENO.html) |
-| Lipid metabolism membership | The frozen candidate universe incorporates rat Reactome v98 membership for metabolism of lipids (R-RNO-556833), linked to study features in the authors’ reanalysis. | Reactome annotation data CC0. [Reactome v98](https://reactome.org/about/news/299-version-98-released) · [Reactome license](https://reactome.org/license) |
-| External pulmonary RNA and lipid figure inputs | Selected numeric results from the authors’ analyses of published datasets are distributed as plotting tables. The source accessions and comparison coverage are listed separately. | Source repositories retain their applicable terms. [Supplement coverage](references/supplement_coverage.tsv) |
-| Reanalysis workflow and statistical outputs | R model runner, Python plotting script, recorded model outputs and validation tables are the manuscript authors’ reanalysis materials. | Upstream dataset terms apply to source data. No additional software license is supplied for the author analysis code. |
+| Source | Files and use |
+| --- | --- |
+| [MoTrPAC, GSE242354](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242354) | Pinned public phenotype, RNA metadata, and lung, heart and liver raw count R objects from [MotrpacRatTraining6moData](https://github.com/MoTrPAC/MotrpacRatTraining6moData/tree/6d7ddad7085e45230c3f65311a0797636c25f1bc). Cite the [MoTrPAC Study Group](https://doi.org/10.1038/s41586-023-06877-w). |
+| [REDs, GSE243060](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243060) | Public raw count matrix and series metadata used to link records within animals and identify sex and collection phase. Cite [van Rosmalen et al.](https://doi.org/10.1016/j.cmet.2024.08.001). |
+| [Maier, GSE344069](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE344069) | Public library metadata and a derived matrix containing the complete gene background for 72 lung, heart and liver libraries. This is a descriptive comparison under a separate wheel-access and housing exposure. Cite [Maier et al.](https://doi.org/10.1016/j.cell.2026.09.044). |
+| [Reactome](https://reactome.org/) and [Ensembl](https://www.ensembl.org/) | Frozen [release 98](https://reactome.org/about/news/299-version-98-released) rat lipid membership, [cholesterol-biosynthesis pathway](https://reactome.org/content/detail/R-RNO-191273), and [Ensembl Compara](https://www.ensembl.org/info/website/tutorials/compara.html) release 116 rat–mouse ortholog mappings. The [benchmark](benchmark/README.md) describes the held-fixed annotation and filters. |
+| Published comparison workbooks | Upstream spreadsheets and exact worksheet locators are listed in [published source notes](notes/published_sources.md). Download the workbooks from their providers to repeat the extraction. |
 
-The [source inventory](references/source_manifest.tsv) records the freeze and SHA-256 of the exact retained input and expected files. To re-create the six-field phenotype projection from the upstream public release, verify the complete PHENO input against its SHA-256 in that inventory and run:
+The [Maier upstream count workbook](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE344nnn/GSE344069/suppl/GSE344069_raw_counts_chronicRW_RNAseq.xlsx) has SHA-256 `ad1e065e61c43929b84127d5aa76b9f2ab1f97fb7d0708829fa0fbbd5addce9a`. With the R package `readxl`, pass the workbook instead of the bundled subset as the first argument to `analysis/maier_descriptive.R` to recreate that subset. The reader identifies columns from the frozen library metadata.
 
-```sh
-Rscript --vanilla derive_phenotype.R PHENO.rda reconstructed_phenotype_animal_fields.tsv
-cmp reconstructed_phenotype_animal_fields.tsv inputs/phenotype_animal_fields.tsv
-```
-
-The RNA sequencing data are archived separately at [GEO GSE242354](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242354).
+Upstream materials retain their source terms. Consult the [MoTrPAC repository's licensing statement](https://github.com/MoTrPAC/MotrpacRatTraining6moData/tree/6d7ddad7085e45230c3f65311a0797636c25f1bc#licenses), [Reactome's licensing statement](https://reactome.org/license) and the original dataset records when redistributing upstream materials.

@@ -1,0 +1,9 @@
+sex	original_arm	zt	source_paper_sacrificed_n	public_lung_heart_liver_n	other_public_tissue_ids_n	any_public_rna_id_n
+female	Control	ZT05	10	3	0	3
+female	Control	ZT17	10	3	0	3
+female	Deficient	ZT05	10	3	0	3
+female	Deficient	ZT17	10	3	0	3
+male	Control	ZT05	10	3	3	6
+male	Control	ZT17	10	3	3	6
+male	Deficient	ZT05	10	3	3	6
+male	Deficient	ZT17	10	3	3	6

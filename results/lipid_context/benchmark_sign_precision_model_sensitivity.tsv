@@ -1,0 +1,13 @@
+reds_model	comparison	both_intervals_exclude_zero	genes_total	genes_with_opposite_point_estimates
+reds_main	MoTrPAC	FALSE	208	82
+reds_main	MoTrPAC	TRUE	10	1
+reds_main	REDs	FALSE	215	106
+reds_main	REDs	TRUE	3	0
+reds_main	REDs_minus_MoTrPAC	FALSE	210	95
+reds_main	REDs_minus_MoTrPAC	TRUE	8	2
+reds_saturated	MoTrPAC	FALSE	208	82
+reds_saturated	MoTrPAC	TRUE	10	1
+reds_saturated	REDs	FALSE	214	105
+reds_saturated	REDs	TRUE	4	1
+reds_saturated	REDs_minus_MoTrPAC	FALSE	211	95
+reds_saturated	REDs_minus_MoTrPAC	TRUE	7	2

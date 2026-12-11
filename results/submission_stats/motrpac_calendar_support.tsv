@@ -1,0 +1,15 @@
+sex	arm	collection_date	shared_date	animals
+male	8w	2018-09-04	FALSE	2
+male	control	2018-09-06	FALSE	1
+male	control	2018-09-07	FALSE	2
+female	8w	2018-10-02	FALSE	1
+female	8w	2018-10-03	FALSE	2
+female	control	2018-10-05	FALSE	1
+male	8w	2018-09-03	TRUE	1
+male	control	2018-09-03	TRUE	1
+male	8w	2018-09-05	TRUE	2
+male	control	2018-09-05	TRUE	1
+female	8w	2018-10-01	TRUE	1
+female	control	2018-10-01	TRUE	2
+female	8w	2018-10-04	TRUE	1
+female	control	2018-10-04	TRUE	2
