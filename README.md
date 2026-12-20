@@ -1,41 +1,55 @@
-# Three-organ *Fads1* RNA reanalysis
+# Lung, heart and liver RNA after exercise
 
-Code and supporting material for the Research Letter *The Liver Shapes Cross-Study Comparisons of Lung-Relative Fads1 RNA*.
+This repository reproduces an earlier three-organ analysis of *Fads1* RNA. It pairs lung, heart and liver samples within 20 MoTrPAC rats and 24 REDs mice. The rat study compared eight weeks of treadmill training with sedentary handling. The mouse study compared higher and lower running requirements for food. Comparisons between studies are descriptive.
 
-[Versioned release and download](https://github.com/CHENMING0610/ajrcmb-lung-exercise-reanalysis/releases/tag/three-organ-v1.0.0) · [Online Supplement (PDF)](support/AJRCMB_Online_Supplement.pdf) · [Data provenance](PROVENANCE.md)
+## Find the original analyses
 
-The analysis starts with public gene-level RNA-seq counts. It pairs lung, heart and liver within each of 20 MoTrPAC rats and 24 REDs mice. The respective contrasts are eight-week treadmill training versus sedentary control, and higher versus lower work requirement for food reward. The between-study differences are descriptive. The Maier wheel-access dataset supplies a separate descriptive comparison.
-
-## Figures and tables
-
-| Display | Files |
+| Analysis | Where to start |
 | --- | --- |
-| Figure 1, organ-specific arm contrasts | [PDF](figures/AJRCMB_Figure_1_Fads1.pdf) · [PNG](figures/AJRCMB_Figure_1_Fads1.png) · [source TSV](figures/AJRCMB_Figure_1_Fads1_source.tsv) |
-| Table 1, between-study differences | [Source TSV](results/revised_statistics/table_1.tsv) · [full contrast results](results/revised_statistics/cross_study.tsv) |
-| Online Supplement | [PDF](support/AJRCMB_Online_Supplement.pdf) · [Word](support/AJRCMB_Online_Supplement.docx) |
-| Figure S1, individual heart-minus-liver values | [PDF](figures/AJRCMB_Figure_S1_Heart_Liver.pdf) · [animal values](figures/AJRCMB_Figure_S1_Heart_Liver_source.tsv) · [mean values](figures/AJRCMB_Figure_S1_Heart_Liver_means.tsv) |
-| Figure S2, comparator sensitivity across lipid genes | [PDF](figures/AJRCMB_Figure_S2_Lipid_Benchmark.pdf) · [gene values](figures/AJRCMB_Figure_S2_Lipid_Benchmark_source.tsv) · [histogram bins](figures/AJRCMB_Figure_S2_Lipid_Benchmark_bins.tsv) |
-| Supplementary models and audits | [Sex and phase models](results/revised_statistics/study_models.tsv) · [sample linkage](results/library_map.tsv) · [REDs inclusion audit](results/submission_stats/reds_selection_by_stratum.tsv) · [date and QC checks](results/revised_statistics/) · [lipid and cholesterol models](results/lipid_context/) |
-| Published contrasts used for comparison | [Many](results/many/many_fads1_contrasts.tsv) · [van Rosmalen](results/published/reds_published_fads1.tsv) · [source locators and hashes](notes/published_sources.md) |
+| Lung–heart screen | [Original code and data](https://github.com/CHENMING0610/ajrcmb-lung-exercise-reanalysis/tree/acc046411e01d8872880790e50b2e9d22cc69fd0) · [Protein and RNA inputs](https://github.com/CHENMING0610/ajrcmb-lung-exercise-reanalysis/tree/acc046411e01d8872880790e50b2e9d22cc69fd0/inputs) |
+| Three-organ RNA analysis | [Release and replay ZIP](https://github.com/CHENMING0610/ajrcmb-lung-exercise-reanalysis/releases/tag/three-organ-v1.0.0) · [Figures and source tables](https://github.com/CHENMING0610/ajrcmb-lung-exercise-reanalysis/tree/three-organ-v1.0.0/figures) · [Online supplement](https://github.com/CHENMING0610/ajrcmb-lung-exercise-reanalysis/blob/three-organ-v1.0.0/support/AJRCMB_Online_Supplement.pdf) |
 
-Figure 1 and Table 1 use the phase-saturated REDs model. The Figure 1 download shows the reproducible statistical panel with text organ labels. Archived additive results are retained for the documented model checks. [Statistical methods](notes/revision_statistics.md) · [Figure sources](notes/figure_replay.md)
+The two analyses share animals. Figure and table numbers refer to the respective archived study. For a fixed copy of all three-organ files, use the [versioned source tree](https://github.com/CHENMING0610/ajrcmb-lung-exercise-reanalysis/tree/three-organ-v1.0.0).
+
+## Check sample selection
+
+- [Library map](results/library_map.tsv) links 132 RNA libraries to 44 animals. [Organ coverage](results/shared_organ_coverage.tsv) shows which tissues could be paired.
+- The [REDs identifiers](results/submission_stats/reds_selection_public_identifiers.tsv) and [counts by stratum](results/submission_stats/reds_selection_by_stratum.tsv) document inclusion by sex, arm and collection phase.
+- The [wheel-access library map](results/maier_library_map.tsv) covers a separate descriptive comparison. [Data provenance](PROVENANCE.md) lists the public inputs and their sources.
 
 ## Reproduce the analysis
 
-Download and extract the replay ZIP from the [versioned release](https://github.com/CHENMING0610/ajrcmb-lung-exercise-reanalysis/releases/tag/three-organ-v1.0.0), or check out the tag `three-organ-v1.0.0`. Run the commands from the archive root. The replay uses the included frozen inputs. The source-workbook comparisons described below use files obtained separately.
-
-The tested environment used R 4.5.3 with Bioconductor 3.22, edgeR 4.8.2, limma 3.66.0, digest 0.6.39 and sandwich 3.1.1. Install the Python dependencies in an environment with Python 3.13. The [core](results/session_info.txt) and [supplementary](results/submission_stats/session_info.txt) R sessions record other package versions.
+Run the following commands from the repository root. The tested environment used Python 3.13 and R 4.5.3 with edgeR 4.8.2, limma 3.66.0, digest 0.6.39 and sandwich 3.1.1. See the [R session](results/session_info.txt) and [Python requirements](requirements.txt).
 
 ```sh
 python3 -m pip install -r requirements.txt
 sh replay.sh
 ```
 
-The script validates `SHA256SUMS.txt`, reconstructs the animal and library sets, reruns the count-based models and sensitivity checks, and regenerates Figure 1, Table 1, and the supplementary figures in `rebuilt/`. Use `sh replay.sh other-output-directory` for a separate run. Frozen figure and table sources are listed above.
+The script verifies [file checksums](SHA256SUMS.txt), rebuilds the linked cohorts from the included counts and metadata, fits the models, and checks the estimates. Once the dependencies are installed, the replay runs offline. To choose a different output directory, run `sh replay.sh output-directory`.
+
+| Output under `rebuilt/` | Contents |
+| --- | --- |
+| `revised_statistics/table_1.tsv` | Three-organ contrasts for the archived Table 1 |
+| `figures/` | Figures 1, S1 and S2 in PDF and PNG format with their source tables |
+| `revised_statistics/` and `submission_stats/` | Model estimates, sample diagnostics and sensitivity checks |
+| `lipid_context/` | Lipid gene comparisons and cholesterol scores |
+
+The scripts read selected reference tables in `results/`, `benchmark/results/` and `pathway/results/` to check reproducibility. The [statistical methods](notes/statistical_methods.md), [sensitivity analyses](notes/revision_statistics.md), [figure instructions](notes/figure_replay.md) and [lipid benchmark](notes/lipid_context.md) explain the outputs.
+
+### Optional checks
+
+Run these commands to regenerate the [additive-model benchmark](benchmark/README.md), cholesterol tables and precision analysis.
+
+```sh
+Rscript --vanilla benchmark/run_background.R . benchmark/inputs/historical_lipid308.tsv benchmark/inputs/ensembl_rat_mouse.tsv rebuilt/benchmark
+Rscript --vanilla analysis/pathway_scores.R . pathway/inputs/reactome_v98_cholesterol.gmt rebuilt/pathway
+Rscript --vanilla analysis/audit_background_precision.R . rebuilt/submission_stats
+```
 
 ### Source-workbook comparisons
 
-The processed comparison results are included. To extract them again, obtain `PASS1B_Lung_Supp_Data.xlsx` and the REDs `Table S2.xlsx` from the [publisher and dataset links](notes/published_sources.md). Check the documented workbook hashes before running:
+The [Many et al.](results/many/many_fads1_contrasts.tsv) and [van Rosmalen et al.](results/published/reds_published_fads1.tsv) comparison tables are included. To repeat the extractions, obtain the two workbooks separately and verify the [source records and checksums](notes/published_sources.md). After the main replay, replace the two example paths below with the local workbook paths.
 
 ```sh
 mkdir -p rebuilt/many
@@ -43,7 +57,3 @@ python3 analysis/extract_many_endpoint.py /path/to/PASS1B_Lung_Supp_Data.xlsx re
 Rscript --vanilla analysis/compare_many_endpoint.R . rebuilt/many/published.tsv benchmark/results/all_gene_results.tsv rebuilt/many
 python3 analysis/extract_reds_published.py '/path/to/Table S2.xlsx' rebuilt/revised_statistics/study_models.tsv rebuilt/reds_published_fads1.tsv
 ```
-
-## Earlier lung–heart analysis
-
-The [historical lung–heart version](https://github.com/CHENMING0610/ajrcmb-lung-exercise-reanalysis/tree/acc046411e01d8872880790e50b2e9d22cc69fd0) remains accessible at its fixed commit. It used overlapping MoTrPAC records and has its own manuscript figure and table numbering.

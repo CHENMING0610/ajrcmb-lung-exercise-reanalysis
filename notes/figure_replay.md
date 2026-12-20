@@ -16,6 +16,6 @@ python3 analysis/render_revised_figures.py \
 | S1 | One point per animal for heart normalized log₂ CPM minus liver normalized log₂ CPM, with an unadjusted mean and Student t interval by sex and arm within each panel. | Panels A, B and C have 20, 12 and 12 animals. The 12 summary markers match the 12 animal cells, and both REDs panels have the same vertical scale. |
 | S2 | Absolute values of the equally sex-weighted REDs-minus-MoTrPAC heart-minus-liver contrast. The source table also records the signed estimates and pointwise intervals from the phase-saturated REDs model. | The 18 bin counts sum to 218. All point estimates agree with the earlier additive-model magnitude inputs to 1 × 10⁻¹², with identical bin totals and identical 15 cholesterol-score members. Fads1 ranks 30/218 and Cyp4b1 ranks 141/218. |
 
-The `figures/` directory contains one `_source.tsv` per current figure. Figure S1 also has a `_means.tsv` and Figure S2 a `_bins.tsv`. Figure 1 uses the phase-saturated REDs model; the exact lower endpoint of the REDs heart interval is −0.0167528 before rounding.
+The replay writes one `_source.tsv` per figure to `rebuilt/figures/`. Figure S1 also has a `_means.tsv` and Figure S2 a `_bins.tsv`. Figure 1 uses the phase-saturated REDs model; the exact lower endpoint of the REDs heart interval is −0.0167528 before rounding.
 
 The three PDFs use 6.36-inch-wide vector artwork with embedded fonts. A 600-dpi PNG accompanies each PDF for manuscript embedding.
